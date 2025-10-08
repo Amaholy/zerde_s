@@ -333,3 +333,34 @@ modalLangBtns.forEach((btn) => {
     }
   })
 })
+
+/* ============== IMAGE MODAL for gallery & bio ============== */
+const imageModal = document.getElementById('imageModal')
+const modalImage = document.getElementById('modalImage')
+const imageModalClose = document.getElementById('imageModalClose')
+
+// обработчик для всех картинок галереи и таймлайна
+document.querySelectorAll('#gallery img, #bio img').forEach((img) => {
+  img.style.cursor = 'zoom-in'
+  img.addEventListener('click', () => {
+    modalImage.src = img.src
+    imageModal.setAttribute('aria-hidden', 'false')
+  })
+})
+
+// закрытие по кнопке
+if (imageModalClose) {
+  imageModalClose.addEventListener('click', () => {
+    imageModal.setAttribute('aria-hidden', 'true')
+    modalImage.src = ''
+  })
+}
+// закрытие по клику вне картинки
+if (imageModal) {
+  imageModal.addEventListener('click', (e) => {
+    if (e.target === imageModal) {
+      imageModal.setAttribute('aria-hidden', 'true')
+      modalImage.src = ''
+    }
+  })
+}
