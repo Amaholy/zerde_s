@@ -1,0 +1,753 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Касымова Бакиза Р. — Педагог</title>
+
+    <!-- Google font -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- FULLSCREEN ENTRY -->
+    <div id="entry" class="entry">
+      <div class="entry-inner">
+        <!-- added teacher photo on entry -->
+        <div class="entry-photo-wrap" aria-hidden="true">
+          <img
+            src="images/teacher-hero.jpg"
+            alt="Касымова Бакиза"
+            class="entry-photo"
+          />
+        </div>
+
+        <h1>Добро пожаловать</h1>
+        <p>Сайт педагогa — Касымова Бакиза Рахымбаевна</p>
+        <button id="enterBtn" class="btn primary">Войти на сайт</button>
+        <p class="entry-hint">Нажмите Enter или кликните "Войти"</p>
+      </div>
+      <div class="entry-decor"></div>
+    </div>
+
+    <!-- PAGE CONTENT -->
+    <div id="page" class="page hidden">
+      <!-- top decorative hero with animated gradient + subtle particles -->
+      <header class="hero" id="hero">
+        <div class="container hero-grid">
+          <div class="hero-left">
+            <div class="kicker">Учитель · Исследователь · Наставник</div>
+            <h2 class="hero-title">Касымова Бакиза Рахымбаевна</h2>
+            <p class="hero-lead">
+              Педагог с опытом, автор методических материалов и человек, который
+              вдохновляет поколения.
+            </p>
+
+            <div class="hero-actions">
+              <button class="btn ghost" id="openMainPdf">Открыть PDF</button>
+              <a href="docs/main.pdf" download class="btn">Скачать PDF</a>
+            </div>
+          </div>
+
+          <div class="hero-right">
+            <div class="photo-card">
+              <img
+                src="images/teacher-hero.jpg"
+                alt="Касымова Бакиза"
+                class="photo"
+              />
+              <div class="photo-tag">Педагог</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- subtle animated background shapes -->
+        <svg
+          class="bg-shapes"
+          viewBox="0 0 800 400"
+          preserveAspectRatio="none"
+          aria-hidden="true"
+        >
+          <defs>
+            <linearGradient id="g1" x1="0" x2="1">
+              <stop offset="0" stop-color="#e6f7ff" />
+              <stop offset="1" stop-color="#f8fbff" />
+            </linearGradient>
+          </defs>
+          <path
+            d="M0 100 Q200 0 400 80 T800 100 L800 400 L0 400 Z"
+            fill="url(#g1)"
+            opacity="0.9"
+          >
+            <animate
+              attributeName="d"
+              dur="12s"
+              repeatCount="indefinite"
+              values="M0 100 Q200 0 400 80 T800 100 L800 400 L0 400 Z;
+                    M0 80 Q200 40 400 100 T800 60 L800 400 L0 400 Z;
+                    M0 120 Q200 20 400 60 T800 120 L800 400 L0 400 Z;
+                    M0 100 Q200 0 400 80 T800 100 L800 400 L0 400 Z"
+            />
+          </path>
+        </svg>
+      </header>
+
+      <!-- NAV -->
+      <nav class="topnav" id="topnav">
+        <div class="container nav-inner">
+          <div class="brand">KB</div>
+          <ul class="nav-links">
+            <li><a href="#home" class="nav-link">Главная</a></li>
+            <li><a href="#bio" class="nav-link">Биография</a></li>
+            <li><a href="#philosophy" class="nav-link">Философия</a></li>
+            <li><a href="#legacy" class="nav-link">Признание</a></li>
+            <li><a href="#publications" class="nav-link">Публикации</a></li>
+            <li><a href="#gallery" class="nav-link">Галерея</a></li>
+            <li><a href="#reviews" class="nav-link">Отзывы</a></li>
+          </ul>
+        </div>
+      </nav>
+
+      <main id="home" class="main">
+        <!-- INTRO / MAIN PDF -->
+        <section class="section intro container">
+          <div class="intro-grid">
+            <div class="intro-card">
+              <h3>Краткое введение</h3>
+              <p class="muted">
+                Краткое описание деятельности, миссии и основных направлений
+                педагогической работы.
+              </p>
+              <p class="muted small">
+                PDF материал на странице — готовый для просмотра и скачивания.
+              </p>
+              <div class="actions">
+                <button class="btn outline" id="viewMainPdf">
+                  Просмотреть PDF
+                </button>
+                <a class="btn" href="docs/main.pdf" download>Скачать</a>
+              </div>
+            </div>
+
+            <div class="intro-media">
+              <img
+                src="images/intro-photo.jpg"
+                alt="intro"
+                class="intro-photo"
+              />
+            </div>
+          </div>
+        </section>
+
+        <!-- BIO - horizontal timeline (longer) -->
+        <section id="bio" class="section container">
+          <div class="section-head">
+            <h3>1) Биография</h3>
+            <p class="muted">
+              Жизненный путь, становление и профессиональная деятельность.
+            </p>
+          </div>
+
+          <div class="timeline-wrap">
+            <button class="tl-btn prev" data-dir="-1" aria-label="prev">
+              ‹
+            </button>
+
+            <div
+              class="timeline-track"
+              id="timelineTrack"
+              tabindex="0"
+              aria-label="История — прокручиваемая лента"
+            >
+              <!-- Items (static in HTML) -->
+              <article class="tl-item">
+                <div class="tl-year">1947</div>
+                <img src="images/tl-1980.jpg" alt="" />
+                <h4>Рождение</h4>
+                <p class="muted">
+                  Касымова Бакиза Рахымбаевна родилась 20 сентября 1947 года в
+                  селе Бирлик Мойынкумского района Жамбылской области.
+                </p>
+              </article>
+
+              <article class="tl-item">
+                <div class="tl-year">1970-1975</div>
+                <img src="images/tl-1998.jpg" alt="" />
+                <h4>Университет</h4>
+                <p class="muted">
+                  В 1970 году она поступила в Казахский государственный
+                  университет имени Аль-Фараби и в 1975 году с отличием окончила
+                  его. По специальности Бакиза Рахымбаевна — учитель казахского
+                  языка и литературы.
+                </p>
+              </article>
+
+              <article class="tl-item">
+                <div class="tl-year">1976</div>
+                <img src="images/tl-2004.jpg" alt="" />
+                <h4>Трудовой путь</h4>
+                <p class="muted">
+                  Свой трудовой путь Бакиза Рахимбаевна начала в 1976 году в
+                  Амангельдинском районе Буйректальской средней школе.
+                </p>
+              </article>
+
+              <article class="tl-item">
+                <div class="tl-year">1980-ые</div>
+                <img src="images/tl-2008.jpg" alt="" />
+                <h4>Директор школы</h4>
+                <p class="muted">
+                  Начала с должности заместителя директора по воспитательной
+                  работе, затем стала заместителем по учебной части, а в течение
+                  десяти лет была директором школы.
+                </p>
+              </article>
+
+              <article class="tl-item">
+                <div class="tl-year">1990-ые</div>
+                <img src="images/tl-2015.jpg" alt="" />
+                <h4>Трудные времена</h4>
+                <p class="muted">
+                  в 90-е годы, когда в школе не было отопления, именно она
+                  добилась его проведения и способствовала сохранению здания.
+                  Она наладила связь с выпускниками школы, привлекала их к
+                  помощи, обеспечивала обучение и получение квалификации для
+                  специалистов, которых в школе не хватало.
+                </p>
+              </article>
+
+              <article class="tl-item">
+                <div class="tl-year">1990-ые</div>
+                <img src="images/tl-2020.jpg" alt="" />
+                <h4>Достижения и признание</h4>
+                <p class="muted">
+                  Бакиза Рахымбаевна была отмечена районными и областными
+                  наградами. В 1988 году получила Почётную грамоту Министерства
+                  образования Республики Казахстан. В 1992 году ей было
+                  присвоено звание «Отличник образования» и «Учитель-методист»,
+                  а в 1996 году она была награждена медалью имени Ыбрая
+                  Алтынсарина. Бакиза Рахымбаевна была депутатом районного и
+                  областного маслихатов.
+                </p>
+              </article>
+
+              <article class="tl-item">
+                <div class="tl-year">2008</div>
+                <img src="images/tl-2023.jpg" alt="" />
+                <h4>Заслуженный отдых</h4>
+                <p class="muted">
+                  В 2008 году Бакиза Рахимбаевна вышла на заслуженный отдых и
+                  переехала в город Костанай.После выхода на пенсию она
+                  продолжила заниматься творчеством. Рассказ, отправленный ею на
+                  конкурс по теме Великой Отечественной войны, занял первое
+                  место. Эта работа стала памятным подарком её матери — знаком
+                  любви и уважения.
+                </p>
+              </article>
+
+              <article class="tl-item">
+                <div class="tl-year">2020</div>
+                <img src="images/tl-2025.jpg" alt="" />
+                <h4>Утрата</h4>
+                <p class="muted">
+                  1 июля 2020 года, после тяжёлой болезни, супруг Жумагали ушёл
+                  из жизни. Его смерть стала невосполнимой утратой для всей
+                  семьи. Он был не только верным супругом, но и надёжной опорой,
+                  человеком доброго сердца, мудрым советчиком и искренним
+                  другом. Его светлая память навсегда останется в сердце Бакизы
+                  Рахымбаевны и в сердцах всех, кто знал и любил его.
+                </p>
+              </article>
+            </div>
+
+            <button class="tl-btn next" data-dir="1" aria-label="next">
+              ›
+            </button>
+          </div>
+
+          <div class="bio-text-grid">
+            <div>
+              <h4>Жизненный путь и становление</h4>
+              <p class="muted">
+                Касымова Бакиза Рахымбаевна родилась в 1947 году в Жамбылской
+                области. Выбор профессии во многом определили её мать и школьная
+                учительница Акбала Баданова. Атмосфера семьи, встреча с акыном
+                Кененом Әзірбаевым и обучение в сильной школе способствовали
+                формированию интереса к литературе и педагогике. В университете
+                проявила лидерские качества, возглавляя студсовет и профком
+                факультета.
+              </p>
+            </div>
+            <div>
+              <h4>Профессиональная деятельность</h4>
+              <p class="muted">
+                С 1976 по 2008 годы работала в Буйректальской школе, где прошла
+                путь от завуча до директора. Под её руководством школа вошла в
+                число лучших в районе, дала десятки специалистов, в том числе
+                учителей и журналистов. Она добилась улучшения условий обучения,
+                создала музей, инициировала установку памятника педагогам.
+                Награждена Почётной грамотой Минобразования, званиями «Отличник
+                образования», «Учитель-методист» и медалью имени Ы. Алтынсарина.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Philosophy -->
+        <section id="philosophy" class="section container light">
+          <div class="section-head">
+            <h3>2) Педагогическая философия</h3>
+          </div>
+          <div class="two-col">
+            <div class="card">
+              <h4>Основные принципы</h4>
+              <ul class="muted">
+                <li>
+                  Индивидуальный подход — раскрытие потенциала каждого ученика с
+                  учётом его особенностей.
+                </li>
+                <li>
+                  Проектная деятельность — обучение через практику, исследование
+                  и самостоятельные задания.
+                </li>
+                <li>
+                  Критическое мышление и творчество — развитие умения
+                  анализировать, задавать вопросы и находить нестандартные
+                  решения.
+                </li>
+              </ul>
+            </div>
+            <div class="card media">
+              <img src="images/philosophy.jpeg" alt="" />
+            </div>
+          </div>
+        </section>
+
+        <!-- Legacy -->
+        <section id="legacy" class="section container">
+          <div class="section-head">
+            <h3>3) Признание и наследие</h3>
+          </div>
+          <div class="two-col reverse">
+            <div class="card media">
+              <img src="images/legacy.jpeg" alt="" />
+            </div>
+            <div class="card">
+              <h4>Награды и вклад</h4>
+              <p class="muted">
+                <li>
+                  Почётная грамота Министерства образования Республики Казахстан
+                  (1988)
+                </li>
+                <li>Звание «Отличник образования» (1992)</li>
+                <li>Звание «Учитель-методист» (1992)</li>
+                <li>Медаль имени Ыбрая Алтынсарина (1996)</li>
+                <li>
+                  Награды районного и областного уровней Медаль Абайского НИИ
+                  «За значительный вклад в развитие учения Абая» (2025)
+                </li>
+                <li>
+                  Открытие методической комнаты её имени в Буйректальской
+                  средней школе (2023)
+                </li>
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Publications -->
+        <section id="publications" class="section container light">
+          <div class="section-head">
+            <h3>4) Публикации</h3>
+          </div>
+
+          <div class="pub-grid">
+            <article class="pub-card">
+              <img src="images/pub-icon.png" alt="pub" />
+              <div class="pub-body">
+                <h4>ДАРА ОРАЗ, ДАНА ОРАЗ</h4>
+                <p class="muted">Краткое описание публикации.</p>
+                <div class="pub-actions">
+                  <button class="btn outline viewPdf" data-pdf="docs/pub-1.pdf">
+                    Просмотреть
+                  </button>
+                  <a class="btn" href="docs/pub-1.pdf" download>Скачать</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="pub-card">
+              <img src="images/pub-icon.png" alt="pub" />
+              <div class="pub-body">
+                <h4>Тастандылар немесе «ғайыптан» пайда болғандар туралы…</h4>
+                <p class="muted">Краткое описание второй публикации.</p>
+                <div class="pub-actions">
+                  <button class="btn outline viewPdf" data-pdf="docs/pub-2.pdf">
+                    Просмотреть
+                  </button>
+                  <a class="btn" href="docs/pub-2.pdf" download>Скачать</a>
+                </div>
+              </div>
+            </article>
+            <article class="pub-card">
+              <img src="images/pub-icon.png" alt="pub" />
+              <div class="pub-body">
+                <h4>Сағыныш, сағым жылдар, өттің-ау ағып жылдар...</h4>
+                <p class="muted">Краткое описание второй публикации.</p>
+                <div class="pub-actions">
+                  <button class="btn outline viewPdf" data-pdf="docs/pub-3.pdf">
+                    Просмотреть
+                  </button>
+                  <a class="btn" href="docs/pub-3.pdf" download>Скачать</a>
+                </div>
+              </div>
+            </article>
+            <article class="pub-card">
+              <img src="images/pub-icon.png" alt="pub" />
+              <div class="pub-body">
+                <h4>ӨМІР ДЕРЕК</h4>
+                <p class="muted">Краткое описание второй публикации.</p>
+                <div class="pub-actions">
+                  <button class="btn outline viewPdf" data-pdf="docs/pub-4.pdf">
+                    Просмотреть
+                  </button>
+                  <a class="btn" href="docs/pub-4.pdf" download>Скачать</a>
+                </div>
+              </div>
+            </article>
+            <article class="pub-card">
+              <img src="images/pub-icon.png" alt="pub" />
+              <div class="pub-body">
+                <h4>Намыспен келген махаббат.</h4>
+                <p class="muted">Краткое описание второй публикации.</p>
+                <div class="pub-actions">
+                  <button class="btn outline viewPdf" data-pdf="docs/pub-5.pdf">
+                    Просмотреть
+                  </button>
+                  <a class="btn" href="docs/pub-5.pdf" download>Скачать</a>
+                </div>
+              </div>
+            </article>
+            <article class="pub-card">
+              <img src="images/pub-icon.png" alt="pub" />
+              <div class="pub-body">
+                <h4>Менің анам</h4>
+                <p class="muted">Краткое описание второй публикации.</p>
+                <div class="pub-actions">
+                  <button class="btn outline viewPdf" data-pdf="docs/pub-6.pdf">
+                    Просмотреть
+                  </button>
+                  <a class="btn" href="docs/pub-6.pdf" download>Скачать</a>
+                </div>
+              </div>
+            </article>
+            <article class="pub-card">
+              <img src="images/pub-icon.png" alt="pub" />
+              <div class="pub-body">
+                <h4>Елжанның ауылдағы оқиғалары</h4>
+                <p class="muted">Краткое описание второй публикации.</p>
+                <div class="pub-actions">
+                  <button class="btn outline viewPdf" data-pdf="docs/pub-7.pdf">
+                    Просмотреть
+                  </button>
+                  <a class="btn" href="docs/pub-7.pdf" download>Скачать</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- Gallery -->
+        <section id="gallery" class="section container">
+          <div class="section-head">
+            <h3>5) Галерея</h3>
+            <p class="muted">
+              Большие фото — листайте стрелками, колесом мыши или свайпайте.
+            </p>
+          </div>
+
+          <div class="gallery-wrap">
+            <button class="g-btn prev" aria-label="prev gallery">‹</button>
+            <div class="gallery-viewport">
+              <div class="gallery-track" id="galleryTrack">
+                <figure class="g-slide">
+                  <img src="images/gallery-2.jpg" alt="" />
+                </figure>
+                <figure class="g-slide">
+                  <img src="images/gallery-1.jpg" alt="" />
+                </figure>
+                <figure class="g-slide">
+                  <img src="images/gallery-3.jpeg" alt="" />
+                </figure>
+                <figure class="g-slide">
+                  <img src="images/gallery-4.jpeg" alt="" />
+                </figure>
+                <figure class="g-slide">
+                  <img src="images/gallery-5.jpeg" alt="" />
+                </figure>
+                <figure class="g-slide">
+                  <img src="images/gallery-6.jpeg" alt="" />
+                </figure>
+              </div>
+            </div>
+            <button class="g-btn next" aria-label="next gallery">›</button>
+          </div>
+        </section>
+
+        <!-- Reviews -->
+        <section id="reviews" class="section container light">
+          <div class="section-head">
+            <h3>6) Отзывы</h3>
+          </div>
+
+          <div class="reviews-row">
+            <div class="review-card" data-review-id="1">
+              <p class="quote">
+                «Бакиза Рахымбайқызымен 22 жыл бірге жұмыс істедік. Қазақ тілі
+                мен әдебиетінің жетік мұғалімі және шебер басшы болды. Басқару
+                әдісі ерекше, мектеп оқушылары апайды жақсы көрді. Сол кездің
+                өзінде сабақты жаңа тәсілмен беретін. Сонымен қатар Бакиза апай
+                үлгілі ана. Өз балаларын жоғары оқу орындарында оқытып, қазіргі
+                кезде Қазакстанның түкпір түкпірінде жұмыс істеп жүр. Жылма жыл
+                мектеп тулектерінің жоғары оқуға түсуіне ықпал жасап, бағыттан,
+                көпшілігінің ауылға келуіне себепші болды.Бакиза Рахымбаевна өте
+                қарапайым, бойындағы сыпайылықтан басқа ән айтуды жақсы көретін.
+                Ескі әндердің біразын ұжыммен жиналғанда айтып, бәрімізге ән
+                шырқатып жіберетін.Менің балам Мархабаттың бойындағы әнге
+                бейімділікті байқап аудандық «Абай оқуы» байқауына өзі дайындап
+                жылда 1,2 орын алатынбыз. Музыка пәні мұғалімінің жоқтығына
+                қарамастан сондай жоғары дәрежеге жететінбіз. Ол кісінің тұсында
+                басқа да аудандық байқаулардан жүлделі орын алатынбыз. Аудандық
+                байқауларға өзі кірісіп дайын болғанша кадағалайтын. Менін атам
+                айтып отыратын: «Келін болсан Бакизадай бол, өйткені ол артық
+                сөйлемейді бірқалыпты» - дейтін. Жас келіндер үлгі алыңдар деп
+                мақтап отыратын. Апайдың өзін өзі ұстауы жастарға үлгі еді. »
+              </p>
+              <div class="by muted">
+                — Алмаганбетова Зауреш Социалқызы, Әріптесі, зейнеткер,
+                математика пәнінің мұғалімі.
+              </div>
+
+              <!-- language buttons -->
+              <div class="lang-controls">
+                <button class="lang-btn" data-lang="ru">Русский</button>
+                <button class="lang-btn" data-lang="kz">Қазақша</button>
+                <button class="review-toggle btn ghost" aria-expanded="false">
+                  Полный текст
+                </button>
+              </div>
+
+              <!-- hidden translations -->
+              <div class="review-ru hidden-translation">
+                «Вместе с Бакизой Рахымбайкызы мы работали 22 года. Она —
+                опытный учитель казахского языка и литературы и талантливый
+                руководитель. Ее методы управления были особенными, ученики
+                очень любили Бакизу апай. Уже тогда она преподавала по-новому.
+                Бакиза апай — примерная мать: своих детей она подготовила к
+                вузам, и сейчас многие из них работают по всей стране. Она
+                способствовала тому, что выпускники чаще поступали в высшие
+                учебные заведения и возвращались работать в села. Бакиза
+                Рахымбаевна очень простая, сдержанная, любит петь старые песни
+                на собраниях. Мой сын Мархабат благодаря её подготовке ежегодно
+                занимал призовые места в районном конкурсе «Абай оқуы». Несмотря
+                на отсутствие преподавателя музыки, мы достигали высоких
+                результатов. »
+              </div>
+              <div class="review-kz hidden-translation">
+                «Біз Бакиза Рахымбайқымен 22 жыл бірге қызмет атқардық. Қазақ
+                тілі мен әдебиетінің білікті мұғалімі, шебер басшы болды.
+                Басқару әдісі ерекше, оқушылар апайды жақсы көрді. Ол сабақ
+                беруді жаңаша өткізетін. Сонымен қатар Бакиза апай - үлгілі ана:
+                балаларын жоғары оқу орындарына дайындап, қазір ел бойынша жұмыс
+                істейді. Ол мектеп түлектерінің жоғары оқу орындарына түсуіне
+                ықпал етті. Апай қарапайым, сыпайы, жиында ескі әндерді айтып,
+                бәрімізге көңіл бөлетін. Менің балам Мархабат апайдың
+                дайындығымен аудандық байқаулардан жүлделі орын алған. »
+              </div>
+            </div>
+
+            <div class="review-card" data-review-id="2">
+              <p class="quote">
+                «Бәкиза Рахымбаева Қасымова 40 жылдан астам ұстаздық қызметте
+                болды. Ұлағатты ұстазды құрмет тұтқан оқушылары мыңдап саналады.
+                Еңбегі еленген ұстаздың атақтары да баршылық.Облыс,
+                республиканың, Оқу ағарту министрлігінің мадақтамаларымен
+                марапатталған. Ұлағатты ұстаздың кәсіби біліктілігі анағұрлым
+                биік,жоғары деңгейде. Бәкиза Рахымбаевнаны мен1973 жылдан бастап
+                білемін. Жолдасы Қасымов Жұмағали Хамитұлына тұрмысқа шыққан
+                кезде мен Алматыдан келгенде қарсы алуға барып,ауылы Бүйректалға
+                жеткіздім. Алматы мемлекеттік университетінің филология
+                факультетін аяқтаған жас келіншек Бүйректалда мұғалімдік,
+                директорлық қызметті абыроймен атқарды. Бәкиза Рахымбаевна -
+                үлгілі ана, өнегелі әже.5 бала өсіріп,тәрбиелеп,10 немеренің
+                қызығын көріп отырған қадірлі әже. »
+              </p>
+              <div class="by muted">
+                — Ахметбеков Дауренбек. Ветеран труда. Член Союза Журналистов
+                Республики Казахстан
+              </div>
+
+              <div class="lang-controls">
+                <button class="lang-btn" data-lang="ru">Русский</button>
+                <button class="lang-btn" data-lang="kz">Қазақша</button>
+                <button class="review-toggle btn ghost" aria-expanded="false">
+                  Полный текст
+                </button>
+              </div>
+
+              <div class="review-ru hidden-translation">
+                «Бәкиза Рахымбаева (Касымова) работала учителем более 40 лет. Ее
+                уважают тысячи учеников. За заслуги она отмечена наградами
+                области и страны, получила благодарности от Министерства
+                просвещения. Ее профессионализм на высоком уровне. Я знаю Бәкизa
+                с 1973 года. После замужества и переезда она с честью выполняла
+                педагогическую и директорскую работу в Буйректале. Бәкиза апай —
+                образец матери и бабушки: воспитала 5 детей и наслаждается
+                успехами 10 внуков. »
+              </div>
+              <div class="review-kz hidden-translation">
+                «Бәкиза Рахымбаева Қасымова 40 жылдан астам ұстаздық қызмет
+                атқарды. Оны мыңдаған шәкірт құрмет тұтады. Ол облыстық,
+                республикалық деңгейдегі марапаттарға ие болды, Білім
+                министрлігінің қағаздарымен марапатталған. Кәсіби біліктілігі
+                жоғары деңгейде. Мен оны 1973 жылдан білемін. Ол талай шәкірт
+                тәрбиелеп, үлгілі ана мен әже болды. »
+              </div>
+            </div>
+
+            <div class="review-card" data-review-id="3">
+              <p class="quote">
+                «Мен 1992 жылы Целиноград педагогикалык мемлекеттік институтын
+                аяктап Буйректал орта мектебіне орыс тілі мен әдебиеті пәні
+                муғалімі болып келгенде Бакиза Рахымбайкызы директордын оқу ісі
+                жөніндегі орынбасары мені жылы жузбен жас маман ретінде қарсы
+                алды. Дегенмен апайдың оқушысы болған біз көзіне тура қарауга
+                батпайтынбыз. Сол кезден бастап жастарды муғалімдік шеберлікке
+                баулыған апай, ауыр сөз айтып кермепті. Ақылмен ,мысал келтіре
+                отырып, қатемізді тузейтін. Казақ тілі маманы болғандыктан ба,
+                табиғи зеректігі ме сөзге шешен, ашулы екенін білдірмейтін
+                бірқалыпты, апайдың айтқанын істемеу екіталай еді. Берген
+                тапсырмасын айтқан уакытына улгіртуге тырысатынбыз. Солай біз
+                жауапкершілікке, тиянақтылыққа уйрендік. Апай шебер
+                ұйымдастырушы еді. 2000 жылдары ултық салт- дәстурді насихаттау
+                мақсатында «Атамекен» атты бағдарламамен мектептер оншақты жыл
+                жумыс істедік. Мен тәрбие орынбасары, апай мектеп директоры,
+                бірлесе отырып багдарлама жасаймыз. Жазушылық қабілеті бар апай
+                ойдан олен шумактарыи шыгарып тастайтын. Шалғайдағы ауылға аудан
+                орталығына қойылым қою ушін оқушылармен, киіз уймен кешіп бару
+                оңай жумыс емес еді. Сол қиындықты женіп, ужымның басын
+                біріктіріп, окушылардың тамағынан киіміне дейін, апаратын
+                көлігіне дейін ойластыратын. Бұл жылда болатын іс -шара мектеп
+                муғалімдеріне өте ауыр еді. Қойылымды айлап дайындап, жоқтан бар
+                шықарып роль сомдайтын окушыларды киіндіру де қаражат аз кезінде
+                шешімін таппайтын тығырықтан шығатынбыз. Ал тоқсаныншы
+                жылдардағы жылуы жоқ мектепті ұстап қалу, шалғайдагы мектепке
+                мамандар тарту, тоқырау жылдары мектепке келе алмай отырган
+                балаларға көмек уйымдастырып окуқа әкелу, толып жатқан
+                қиындықтардан шығып мектепті дамуға суйрелегені нағыз «Нар»
+                десем артық айтпас едім. Ал отбасында балаларға қарау, отағасы
+                Жумағали ағамыз ел баскарған кісі, уйге сырттан конақ көп
+                келеді, соның бәріне улгіру... бір адамның басынан артылар
+                куйбең шаруа, соның бәріне төзудің өзі бөлек ерлік. Менің
+                анам,Ғайнижамал Жұмасайқызы «келін болсаң Бакизадай бол» - деп
+                көп айтатын. Себебі Бакиза апай үлкенді сыйлайтын, кішіге ізет
+                көрсететін мінезімен елге сыйлы болды. Міне бугінгі таңда
+                енбегінің зейнетін көріп отырған Бакиза Рахымбайқызына зор
+                денсаулық, отбасына амандық, Алла берген жасты жасап немере,
+                шөберелердің кұрметіне бөлене беруіне тілектеспін. »
+              </p>
+              <div class="by muted">
+                — Баймаганбетова Айман Кулекешқызы, Шәкірті, әріптесі, Бүйкектал
+                орта мектебінің директоры, орыс тілі және әдебиеті пәнінің
+                мұғалімі.
+              </div>
+
+              <div class="lang-controls">
+                <button class="lang-btn" data-lang="ru">Русский</button>
+                <button class="lang-btn" data-lang="kz">Қазақша</button>
+                <button class="review-toggle btn ghost" aria-expanded="false">
+                  Полный текст
+                </button>
+              </div>
+
+              <div class="review-ru hidden-translation">
+                «После окончания в 1992 году пед. института я пришла в Буйректал
+                как учитель русского языка и литературы. Бакиза Рахымбайкызы
+                встретила меня тепло как молодого специалиста и помогала
+                адаптироваться. Она учили нас педагогическому мастерству,
+                объясняя ошибки спокойно и корректно. Под её руководством мы
+                организовывали школьные праздники, театральные постановки,
+                поездки и культурные программы. В сложные 90-е она сумела
+                удержать школу, привлекать специалистов и организовать помощь
+                детям. Бакиза апай — исключительный организатор и человек,
+                которого уважают в обществе. Желаю ей крепкого здоровья и
+                счастья в кругу семьи. »
+              </div>
+              <div class="review-kz hidden-translation">
+                «1992 жылы институтты бітіріп, Буйректал орта мектебіне келгенде
+                мені Бакиза Рахымбайқызы жылы жүзбен қарсы алып, жас маман
+                ретінде қолдап, тәрбиеледі. Ол бізге ұстаздық шеберлікті
+                үйретіп, қатені сабырмен түзететін. Апайдың басшылығымен
+                оқушылармен қойылымдар, іс-шаралар ұйымдастырдық. Қиын
+                90-жылдары мектепті сақтап, мамандар тартуға үлес қосқан нағыз
+                адам. Бакиза апайға зор денсаулық пен отбасына амандық тілеймін.
+                »
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <div class="container footer-inner">
+          <div>© <span id="year"></span> Касымова Бакиза</div>
+          <div class="muted">Copyright</div>
+        </div>
+      </footer>
+    </div>
+
+    <!-- PDF modal -->
+    <div id="pdfModal" class="pdf-modal" aria-hidden="true">
+      <div class="pdf-modal-content">
+        <button id="pdfClose" class="modal-close" aria-label="закрыть">
+          ✕
+        </button>
+        <iframe id="pdfFrame" src="" title="PDF viewer"></iframe>
+      </div>
+    </div>
+
+    <!-- REVIEW FULLSCREEN MODAL (added) -->
+    <div
+      id="reviewModalFullscreen"
+      class="review-fullscreen-modal"
+      aria-hidden="true"
+    >
+      <div
+        class="review-fullscreen-inner"
+        role="dialog"
+        aria-modal="true"
+        aria-label="Отзыв на весь экран"
+      >
+        <button
+          id="reviewModalClose"
+          class="modal-close"
+          aria-label="закрыть отзыв"
+        >
+          ✕
+        </button>
+        <div class="review-fullscreen-body container">
+          <div id="reviewModalQuote" class="modal-quote"></div>
+          <div class="modal-lang-actions">
+            <button class="modal-lang-btn" data-lang="ru">Русский</button>
+            <button class="modal-lang-btn" data-lang="kz">Қазақша</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
